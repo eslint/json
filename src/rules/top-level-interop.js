@@ -42,7 +42,7 @@ export default /** @satisfies {TopLevelInteropRuleDefinition} */ ({
 				const { type } = node.body;
 				if (type !== "Object" && type !== "Array") {
 					context.report({
-						loc: node.loc,
+						loc: node.body.loc,
 						messageId: "topLevel",
 						data: { type },
 					});

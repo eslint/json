@@ -62,6 +62,18 @@ ruleTester.run("top-level-interop", rule, {
 			code: '{"foo": 1, "foo": 2}',
 			language: "json/json5",
 		},
+		{
+			code: '// eslint-disable-next-line rule-to-test/top-level-interop\n"hello"',
+			language: "json/jsonc",
+		},
+		{
+			code: '// comment\n"hello" // eslint-disable-line rule-to-test/top-level-interop',
+			language: "json/jsonc",
+		},
+		{
+			code: "/* eslint-disable-next-line rule-to-test/top-level-interop */\n'hello'",
+			language: "json/json5",
+		},
 	],
 	invalid: [
 		{
@@ -121,6 +133,37 @@ ruleTester.run("top-level-interop", rule, {
 					column: 1,
 					endLine: 1,
 					endColumn: 6,
+				},
+			],
+		},
+		{
+			code: "\n  1",
+			errors: [
+				{
+					messageId: "topLevel",
+					data: {
+						type: "Number",
+					},
+					line: 2,
+					column: 3,
+					endLine: 2,
+					endColumn: 4,
+				},
+			],
+		},
+		{
+			code: '// comment\n  "foo" // trailing',
+			language: "json/jsonc",
+			errors: [
+				{
+					messageId: "topLevel",
+					data: {
+						type: "String",
+					},
+					line: 2,
+					column: 3,
+					endLine: 2,
+					endColumn: 8,
 				},
 			],
 		},
