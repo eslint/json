@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.2](https://github.com/eslint/json/compare/json-v2.1.1...json-v2.1.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* correct optional parameter types in `JSONLanguage` ([#295](https://github.com/eslint/json/issues/295)) ([ba1d53f](https://github.com/eslint/json/commit/ba1d53f73bc0937b0dcb8c3e31f57f572da2064b))
+* preserve default JSON mode when options are omitted ([#296](https://github.com/eslint/json/issues/296)) ([70ec84b](https://github.com/eslint/json/commit/70ec84b9bf752a5a0bb79de875e6faca2ee0f176))
+* report top-level value location in `top-level-interop` ([#301](https://github.com/eslint/json/issues/301)) ([4359898](https://github.com/eslint/json/commit/43598986cb40321ebd6de04a8c0807bf1e6ccca0))
+
 ## [2.1.1](https://github.com/eslint/json/compare/json-v2.1.0...json-v2.1.1) (2026-10-06)
 
 
