@@ -30,9 +30,6 @@ coverage
 # Dependency directories
 node_modules/
 
-# JSR build directory
-dist
-
 # TypeScript cache
 *.tsbuildinfo
 
@@ -65,6 +62,7 @@ dist
 package-lock.json
 
 # Build
+dist
 src/build
 
 # Local test files

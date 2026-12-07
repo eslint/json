@@ -35,7 +35,7 @@ bun add @eslint/json -D
 For Deno:
 
 ```shell
-deno add @eslint/json
+deno add npm:@eslint/json
 ```
 
 ## Usage
