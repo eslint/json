@@ -25,6 +25,10 @@ import {
  * @import { JSONLanguageOptions, JSONSyntaxElement } from "../types.js";
  */
 
+/**
+ * @typedef {{LangOptions: JSONLanguageOptions, RootNode: DocumentNode, SyntaxElementWithLoc: JSONSyntaxElement, ConfigNode: Token}} JSONSourceCodeTypeOptions
+ */
+
 //-----------------------------------------------------------------------------
 // Helpers
 //-----------------------------------------------------------------------------
@@ -95,7 +99,7 @@ function processTokens(tokens) {
 
 /**
  * JSON Source Code Object
- * @extends {TextSourceCodeBase<{LangOptions: JSONLanguageOptions, RootNode: DocumentNode, SyntaxElementWithLoc: JSONSyntaxElement, ConfigNode: Token}>}
+ * @extends {TextSourceCodeBase<JSONSourceCodeTypeOptions>}
  */
 export class JSONSourceCode extends TextSourceCodeBase {
 	/**
